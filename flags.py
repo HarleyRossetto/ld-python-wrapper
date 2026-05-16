@@ -6,3 +6,6 @@ class Flags:
 
     def is_xyz_enabled(self, context: Context) -> bool:
         return self._client.variation("xyz", context, False)
+
+    def is_TestFlag_enabled(self, context: Context) -> bool:
+        return self._client.variation("TestFlag", context, False)

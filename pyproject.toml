@@ -5,6 +5,7 @@ version = "0.0.1"
 [tool.poetry.dependencies]
 python = "^3.9"
 launchdarkly-server-sdk = ">=9.0.0"
+redis = {version = "^7.4.0", python = ">=3.10"}
 
 
 [build-system]
